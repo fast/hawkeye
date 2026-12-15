@@ -12,9 +12,9 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-FROM rust:1.89.0-trixie AS builder
+FROM rust:1.91.0-trixie AS builder
 
-ENV RUSTUP_TOOLCHAIN=1.89.0
+ENV RUSTUP_TOOLCHAIN=1.91.0
 WORKDIR /src
 COPY . .
 RUN cargo build --locked --release --package hawkeye --bin hawkeye

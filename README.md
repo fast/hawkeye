@@ -2,7 +2,7 @@
 
 [![Crates.io][crates-badge]][crates-url]
 [![Documentation][docs-badge]][docs-url]
-[![MSRV 1.89][msrv-badge]](https://www.whatrustisit.com)
+[![MSRV 1.91][msrv-badge]](https://www.whatrustisit.com)
 [![Apache 2.0 licensed][license-badge]][license-url]
 [![Build Status][actions-badge]][actions-url]
 
@@ -10,7 +10,7 @@
 [crates-url]: https://crates.io/crates/hawkeye
 [docs-badge]: https://img.shields.io/docsrs/hawkeye
 [docs-url]: https://docs.rs/hawkeye
-[msrv-badge]: https://img.shields.io/badge/MSRV-1.89-green?logo=rust
+[msrv-badge]: https://img.shields.io/badge/MSRV-1.91-green?logo=rust
 [license-badge]: https://img.shields.io/crates/l/hawkeye
 [license-url]: https://www.apache.org/licenses/LICENSE-2.0
 [actions-badge]: https://github.com/fast/hawkeye/actions/workflows/ci.yml/badge.svg
@@ -302,7 +302,7 @@ Release summaries are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 Maintainers can follow [RELEASE.md](RELEASE.md) to prepare, publish, and verify a release.
 
-The minimum supported Rust version is 1.89.0. It may be raised in a minor release; patch releases preserve the minimum version of their corresponding minor release.
+The minimum supported Rust version is 1.91.0. It may be raised in a minor release; patch releases preserve the minimum version of their corresponding minor release.
 
 ## License
 
