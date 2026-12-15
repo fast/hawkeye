@@ -38,7 +38,7 @@ jobs:
           - hawkeye-format-docker
     steps:
       - uses: actions/checkout@v7
-      - uses: dtolnay/rust-toolchain@1.89.0
+      - uses: dtolnay/rust-toolchain@1.91.0
       - uses: astral-sh/setup-uv@v10.0.1
       - name: Test selected file forwarding
         run: |
@@ -49,4 +49,4 @@ jobs:
             "1 file, 0 changes, 0 conflicts, 0 unsupported" \
             "${RUNNER_TEMP}/pre-commit.log"
         env:
-          RUSTUP_TOOLCHAIN: 1.89.0
+          RUSTUP_TOOLCHAIN: 1.91.0
