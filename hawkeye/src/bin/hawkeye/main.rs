@@ -102,14 +102,26 @@ struct EditOptions {
 }
 
 fn main() -> ExitCode {
-    logforth::starter_log::stderr()
-        .filter(RustLogFilterBuilder::from_default_env_or("warn").build())
-        .apply();
+    if let Err(err) = init_logger() {
+        emit_error(&err);
+        return ExitCode::from(2);
+    }
 
     do_main().unwrap_or_else(|err| {
         emit_error(&err);
         ExitCode::from(2)
     })
+}
+
+fn init_logger() -> Result<(), Error> {
+    let filter = RustLogFilterBuilder::from_default_env_or("warn")
+        .or_raise(|| Error::new("cannot parse RUST_LOG filter"))?
+        .build();
+    logforth::starter_log::stderr()
+        .filter(filter)
+        .try_install()
+        .or_raise(|| Error::new("cannot install logger"))?;
+    Ok(())
 }
 
 fn do_main() -> Result<ExitCode, Error> {
