@@ -41,7 +41,7 @@ gix = { version = "0.87.1", default-features = false, features = [
 ignore = { version = "0.4.33" }
 jiff = { version = "0.2.35", default-features = false, features = ["std"] }
 log = { version = "0.4.34", features = ["kv_serde", "serde"] }
-logforth = { version = "0.33.0", features = ["starter-log"] }
+logforth = { version = "0.34.0", features = ["starter-log"] }
 markdown = { version = "1.0.0" }
 minijinja = { version = "2.24.0" }
 serde = { version = "1.0.229", features = ["derive"] }
